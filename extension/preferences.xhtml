@@ -1,0 +1,20 @@
+<vbox id="literature-timer-prefpane"
+      xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+      xmlns:html="http://www.w3.org/1999/xhtml">
+  <groupbox>
+    <description>进度条在 30 分钟时填满，右侧显示实际累计用时（不满 1 小时显示为 XXm）。</description>
+    <hbox align="center" style="gap:8px;margin:8px 0;">
+      <html:label for="literature-timer-fill-color">进度颜色</html:label>
+      <html:input id="literature-timer-fill-color" type="color" preference="extensions.zotero.literatureTimer.barFill"/>
+      <html:label for="literature-timer-track-color" style="margin-inline-start:12px;">底条颜色</html:label>
+      <html:input id="literature-timer-track-color" type="color" preference="extensions.zotero.literatureTimer.barTrack"/>
+    </hbox>
+    <vbox style="gap:6px;margin:6px 0 10px;">
+      <checkbox label="研读满 20 分钟自动写入当天日期到「档案编号」（已有编号时不覆盖）" preference="extensions.zotero.literatureTimer.autoArchiveEnabled"/>
+      <checkbox label="在「研读用时」列显示 PDF 附件绿色圆点" preference="extensions.zotero.literatureTimer.showPdfDot"/>
+    </vbox>
+    <hbox>
+      <button label="恢复默认颜色" oncommand="Zotero.Prefs.clear('extensions.zotero.literatureTimer.barFill', true); Zotero.Prefs.clear('extensions.zotero.literatureTimer.barTrack', true);"/>
+    </hbox>
+  </groupbox>
+</vbox>

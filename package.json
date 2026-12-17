@@ -1,0 +1,21 @@
+{
+  "name": "zotero-literature-timer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Zotero 7/8/9/10 extension for automatic reading time tracking, PDF indicator dots, and auto-recording study date into archiveLocation.",
+  "license": "MIT",
+  "author": "Guo Zhongyuan (GuoZhongyuan-CUFE)",
+  "homepage": "https://github.com/GuoZhongyuan-CUFE/zotero-literature-timer#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GuoZhongyuan-CUFE/zotero-literature-timer.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --check extension/bootstrap.js && node --check extension/core.js && node --check extension/timer.js",
+    "test": "node tests/timer.test.cjs",
+    "build": "python scripts/build.py"
+  }
+}

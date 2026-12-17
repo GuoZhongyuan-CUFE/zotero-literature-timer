@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "研读用时 (Literature Timer)",
+  "version": "1.0.0",
+  "description": "Zotero 7/8/9/10 文献研读自动计时插件：仅在真正阅读 PDF 或文献卡片时累计用时，支持列表进度条（不满一小时显示 XXm）、PDF 绿色圆点标记，以及研读满 20 分钟自动记录当天日期到「档案编号」。",
+  "author": "Guo Zhongyuan (GuoZhongyuan-CUFE)",
+  "applications": {
+    "zotero": {
+      "id": "literature-timer@guozhongyuan-cufe.github.io",
+      "update_url": "https://github.com/GuoZhongyuan-CUFE/zotero-literature-timer/releases/latest/download/update.json",
+      "strict_min_version": "7.0",
+      "strict_max_version": "10.*"
+    }
+  },
+  "homepage_url": "https://github.com/GuoZhongyuan-CUFE/zotero-literature-timer"
+}
